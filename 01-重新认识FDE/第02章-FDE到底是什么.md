@@ -15,7 +15,9 @@
 
 本书将 FDE 定义为：
 
-**FDE（Forward Deployed Engineer，前沿部署工程师）是深入客户或业务现场，以工程能力为核心，连接业务问题、技术方案与真实使用环境，并推动解决方案完成构建、部署、采用和持续改进的复合型工程角色。**
+**FDE（Forward Deployed Engineer）是深入客户或业务现场，以工程能力为核心，连接业务问题、技术方案与真实使用环境，并推动解决方案完成构建、部署、采用和持续改进的复合型工程角色。**
+
+本书统一使用英文缩写 FDE，并采用“前沿部署工程师”作为中文译称。需要说明的是，Forward Deployed Engineer / Forward Deployed Software Engineer 在不同企业的岗位名称、职责范围和组织归属并不完全相同；目前不应把某一种中文译法或某一家公司岗位说明视为全行业统一标准。本书给出的定义是用于学习与实践的工作模型，而非职业资格或行业标准。
 
 这个定义包含五个关键词。
 
@@ -41,7 +43,7 @@ FDE 的工作不是某一个单点动作，而是一条完整责任链：
 6. **促进采用：** 让用户理解、信任并真正使用解决方案。
 7. **验证价值：** 对比基线和上线后的数据，判断是否值得继续投入。
 
-这条责任链与本书的 FDE-7 方法论相对应：Discover、Deconstruct、Define、Design、Develop、Deploy、Drive Value。第 7 章以后会逐步展开每个阶段的工具、交付物和质量门槛。
+这条责任链与本书提出的 FDE-7 方法论相对应：Discover（发现问题）、Deconstruct（解构业务）、Define（定义问题）、Design（设计方案）、Develop（构建系统）、Deploy（部署交付）、Drive Value（持续创造价值）。FDE-7 是本书的实践框架，不是行业统一标准。第二篇将重点展开前 3 个阶段，第三篇与第四篇继续展开方案、构建和部署，第六篇则讨论如何持续创造价值与沉淀组织能力。
 
 需要强调：FDE 对交付链路负有推动和技术责任，不代表可以单方面决定客户的业务政策、预算、组织调整或风险接受。职责必须通过项目章程、合同、权限矩阵和双方责任人明确。
 
@@ -203,8 +205,8 @@ FDE 是一种以工程能力为核心、深入业务现场、承担端到端技�
 
 ## 参考资料
 
-1. Palantir, *Forward Deployed Software Engineer*（官方岗位说明）. https://jobs.lever.co/palantir/dab396d4-2f14-4796-aac0-0d82883dccf0
-2. OpenAI, *Forward Deployed Engineer (FDE) - SF*（官方岗位说明）. https://openai.com/careers/forward-deployed-engineer-%28fde%29-sf-san-francisco/
-3. OpenAI, *Forward Deployed Software Engineer - SF*（官方岗位说明）. https://openai.com/careers/forward-deployed-software-engineer-sf-san-francisco/
+1. Palantir, *Forward Deployed Software Engineer*（官方岗位说明）. https://jobs.lever.co/palantir/dab396d4-2f14-4796-aac0-0d82883dccf0（访问日期：2026-12-24）
+2. OpenAI, *Forward Deployed Engineer (FDE) - SF*（官方岗位说明）. https://openai.com/careers/forward-deployed-engineer-%28fde%29-sf-san-francisco/（访问日期：2026-12-24）
+3. OpenAI, *Forward Deployed Software Engineer - SF*（官方岗位说明）. https://openai.com/careers/forward-deployed-software-engineer-sf-san-francisco/（访问日期：2026-12-24）
 
 > 说明：岗位职责会随组织、团队和招聘周期变化。上述资料用于展示不同企业对相关角色的公开定义，不构成统一职业标准。
