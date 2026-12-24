@@ -35,7 +35,7 @@
 
 而在一些复杂客户场景中，标准产品无法直接覆盖全部问题。企业可能需要把数据接入既有系统、重新组织工作流程、构建定制界面，或将模型能力嵌入特定岗位的日常操作中。此时，团队必须深入客户环境，快速理解问题并验证方案。
 
-FDE（Forward Deployed Engineer，前沿部署工程师）正是在这种工作方式中受到关注的岗位形态。它的关键不是“人在客户现场”，而是工程能力被部署到问题最真实、反馈最直接的地方。
+FDE（Forward Deployed Engineer）正是在这种工作方式中受到关注的岗位形态。中文资料中可见“前沿部署工程师”“前线部署工程师”等译法，目前不宜将某一种译法视为统一的行业标准。本书统一使用英文缩写 FDE，并在首次出现时采用“前沿部署工程师”作为便于阅读的译称。它的关键不是“人在客户现场”，而是工程能力被部署到问题最真实、反馈最直接的地方。
 
 Palantir 长期使用 Forward Deployed Software Engineer（FDSE）这一岗位称谓。其公开岗位资料将工作描述为与客户紧密协作，理解复杂问题，处理数据、设计架构、开发定制应用，并推动项目端到端落地。Palantir 在 2020 年发布的工程师访谈，也描述了 FDSE 贴近客户、围绕客户问题组合平台能力的工作方式。[1][2]
 
@@ -158,6 +158,6 @@ FDE 的出现有长期的产业背景：企业复杂问题需要工程师深入�
 
 1. Palantir, *A Day in the Life of a Palantir Forward Deployed Software Engineer*, 2020-11-02. https://blog.palantir.com/a-day-in-the-life-of-a-palantir-forward-deployed-software-engineer-45ef2de257b1
 2. Palantir, *Forward Deployed Software Engineer*（官方岗位说明）. https://jobs.lever.co/palantir/dab396d4-2f14-4796-aac0-0d82883dccf0
-3. OpenAI, *Forward Deployed Engineer (FDE) - SF*（官方岗位说明）. https://openai.com/careers/forward-deployed-engineer-%28fde%29-sf-san-francisco/
+3. OpenAI, *Forward Deployed Engineer (FDE) - SF*（官方岗位说明）. https://openai.com/careers/forward-deployed-engineer-%28fde%29-sf-san-francisco/（访问日期：2026-12-24）
 
-> 说明：企业招聘页面会随时间变化。本章引用岗位资料用于观察职责形态，不将单个岗位要求视为行业标准。
+> 说明：企业招聘页面会随时间变化。本章引用岗位资料用于观察职责形态，不将单个岗位要求视为行业标准。访问日期仅说明本次核验时间，不保证页面内容此后保持不变。
