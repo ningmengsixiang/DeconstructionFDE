@@ -64,6 +64,7 @@
 采用分析也有隐私边界。只收集评估产品与流程所需的数据，向用户说明用途和访问范围；避免将行为分析转化为未经授权的员工绩效监控。需要录音、屏幕记录或观察个人工作时，应先核实合法依据、组织制度和告知要求，并限制访问、保存期限和二次用途。
 
 现场交付的结束条件不仅是“用户会操作”，还包括支持渠道有效、反馈有人处理、业务负责人接手采用指标、培训材料可维护，以及临时现场账号和数据副本已按约定清理。
+
 ## 本章小结
 现场交付能力要求工程师进入业务环境、建立信任、理解实际工作、推动共创并让系统真正被使用。现场不是展示技术的舞台，而是检验方案能否适应真实世界的地方。
 
@@ -71,4 +72,4 @@
 - [IDEO Design Kit](https://www.designkit.org/)
 - [Nielsen Norman Group](https://www.nngroup.com/articles/)
 - [Prosci ADKAR](https://www.prosci.com/methodology/adkar)
-- [NIST Privacy Framework](https://www.nist.gov/privacy-framework)
+- [NIST Privacy Framework 1.1](https://www.nist.gov/privacy-framework)（2026 年 12 月发布；自愿使用的风险管理工具，不替代适用法律义务）
