@@ -71,6 +71,7 @@
 对于重大方案，形成“假设—验证方法—通过标准—负责人—结果”的验证台账。评审结论可以是通过、补充验证后通过、缩小范围或暂缓。若关键假设尚未验证，方案文件应明确标记为待验证设计，不应包装成已确认架构。
 
 涉及个人信息的项目，应将隐私风险管理贯穿数据流和系统生命周期。NIST Privacy Framework 1.1 于 2026 年 12 月发布，是自愿使用的隐私风险管理工具，不具有法律强制效力；应根据业务所在地的法律义务另行开展合规判断。参考 [NIST Privacy Framework](https://www.nist.gov/privacy-framework)（访问日期：2026-12-25）。
+
 ## 本章小结
 好的 FDE 方案是业务流程、人员、数据、软件、AI 和运行机制的整体设计。先设计业务结果，再设计系统能力；先定义失败边界，再扩大自动化程度。
 
@@ -78,4 +79,4 @@
 - [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
 - [OWASP Top 10 for LLM Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
 - [C4 Model](https://c4model.com/)
-- [NIST Privacy Framework](https://www.nist.gov/privacy-framework)
+- [NIST Privacy Framework 1.1](https://www.nist.gov/privacy-framework)（2026 年 12 月发布；自愿使用的风险管理工具，不替代适用法律义务）
