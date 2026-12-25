@@ -83,10 +83,12 @@ MVP 是验证关键业务假设的最小范围，不是简单删减功能。优�
 建议为每个阶段建立轻量 Gate Review：核对输入是否充分、产物是否可追溯、风险是否有责任人、决策人是否有授权、是否满足退出条件。未通过时可以补充证据、缩小范围、延长验证或停止项目，不应把“已投入成本”当作继续推进的理由。
 
 项目结束也要设置退出条件：客户已接管运行责任；账号、密钥和临时访问已回收；数据按约定保留、归还或删除；未解决风险已移交并被有权主体接受；支持窗口和后续服务边界明确。
+
 ## 本章小结
 FDE 项目是一条从业务问题到持续价值的责任链。项目是否真正结束，取决于客户能否接管系统并持续获得价值。不要从“客户要做什么功能”开始，而要从“共同解决什么问题、如何证明解决了问题”开始。
 
 ## 延伸阅读
+- [PMBOK® Guide — Eighth Edition](https://www.pmi.org/standards/pmbok)（PMI 页面标注出版日期为 2025 年 11 月；具体版本和勘误以官方页面为准）
 - [PMI Standards](https://www.pmi.org/standards)
 - [The Scrum Guide](https://scrumguides.org/)
 - [Google SRE Book](https://sre.google/sre-book/table-of-contents/)
