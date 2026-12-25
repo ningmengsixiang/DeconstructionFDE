@@ -69,11 +69,13 @@ FDE 项目常采用混合模式：前期发现与验证，方案明确后迭代�
 每次状态更新应解释预测变化的原因，例如范围增加、外部依赖延迟、返工、数据质量不足或关键人员不可用。不能通过压低质量门禁、隐藏未完成工作或把风险留到上线后维持表面进度。
 
 当预测偏离基线时，项目负责人应提出可选择的纠偏路径：调整范围、增加经确认的资源、改变交付顺序、延长时间、拆分试点或停止项目。每个选项都说明影响和代价，由有权决策者选择。若采用 Scrum，使用产品目标、迭代目标和 Definition of Done 保持透明；不要把 Scrum 事件简单拼接成项目管理仪式。参考 [The Scrum Guide](https://scrumguides.org/scrum-guide.html)（访问日期：2026-12-25）。
+
 ## 本章小结
 FDE 项目管理的核心，是让不确定性变得可见、可讨论、可决策、可验证。敏捷不是没有计划，灵活不是没有边界；有效计划会随着证据更新。
 
 ## 延伸阅读
 - [The Scrum Guide](https://scrumguides.org/)
 - [Kanban Guides](https://kanbanguides.org/)
+- [PMBOK® Guide — Eighth Edition](https://www.pmi.org/standards/pmbok)
 - [PMI Standards](https://www.pmi.org/standards)
 - [DORA](https://dora.dev/)
