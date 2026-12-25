@@ -86,6 +86,7 @@ DORA 当前公开的交付绩效模型采用五项指标：变更前置时间、
 FDE 项目还需增加业务和 AI 专项指标。模型准确率、引用支持度、人工修改率、任务完成率、拒答恰当性、延迟和单位成本应结合真实任务集解释；离线评测不能替代线上监控，线上指标也不能替代人工抽检。任何指标都应同时说明数据来源、口径、观察窗口、分组和已知偏差。
 
 避免以下反模式：只追求部署频率而忽略故障；以代码行数、提交次数或关闭工单量衡量工程师价值；以模型单一准确率代表系统质量；用用户活跃度掩盖业务目标没有改善。指标必须服务于诊断与学习，而非制造表面绩效。
+
 ## 本章小结
 质量体系让团队持续证明自己交付的是正确、安全、可运行且可维护的成果。FDE 不仅推动项目完成，还要让客户知道交付了什么、残余风险是什么、如何接管系统以及如何衡量后续价值。没有证据的完成只是口头承诺。
 
@@ -94,4 +95,5 @@ FDE 项目还需增加业务和 AI 专项指标。模型准确率、引用支持
 - [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/)
 - [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
 - [Google SRE Book](https://sre.google/sre-book/table-of-contents/)
-- [DORA](https://dora.dev/)
+- [DORA software delivery performance metrics](https://dora.dev/guides/dora-metrics/)
+- [DORA metrics history](https://dora.dev/insights/dora-metrics-history/)
