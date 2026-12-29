@@ -53,7 +53,7 @@
 - [行业案例库编写规范](08-行业案例库/案例库说明.md)
 - [FDE 实战工具模板](10-工具模板/README.md)
 - [参考资料与研究规范](references/README.md)
-- [出版审校报告](EDITORIAL_REVIEW.md)\n- [事实与引用核验台账](SOURCE_AUDIT.md)
+- [出版审校报告](EDITORIAL_REVIEW.md)\n- [事实与引用核验台账](SOURCE_AUDIT.md)\n- [中国行业法规与标准矩阵](CHINA_INDUSTRY_REGULATORY_MATRIX.md)
 - [贡献指南](CONTRIBUTING.md)
 - [版本记录](CHANGELOG.md)
 
